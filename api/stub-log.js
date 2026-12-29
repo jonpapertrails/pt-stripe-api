@@ -8,7 +8,7 @@
 //   STUB_WEBHOOK_URL  the HubSpot webhook URL (defaults to the one below)
 
 const DEFAULT_WEBHOOK =
-  'https://api.hubapi.com/automation/v4/webhook-triggers/20636129/fqzMWj2';
+  'https://api.hubapi.com/automation/v4/webhook-triggers/20636129/QPppcEn';
 
 function clip(value, max) {
   return String(value == null ? '' : value).trim().slice(0, max);
